@@ -132,13 +132,13 @@
                 {{#custom}}
                     {{#longcustomfields}}
                         <li class="nav-item">
-                            <a class="nav-link" href="#tab-{{shortname}}" data-toggle="tab">{{title}}</a>
+                            <a class="nav-link" href="#tab-{{shortname}}" data-bs-toggle="tab">{{title}}</a>
                         </li>
                     {{/longcustomfields}}
                 {{/custom}}
                 {{#hasinstructors}}
                     <li class="nav-item">
-                        <a class="nav-link" href="#tab-experts" data-toggle="tab">{{#str}}teachers{{/str}}</a>
+                        <a class="nav-link" href="#tab-experts" data-bs-toggle="tab">{{#str}}teachers{{/str}}</a>
                     </li>
                 {{/hasinstructors}}
                 </ul>
@@ -280,7 +280,7 @@
                             </div>
                         {{/latestcomments}}
                         <div class="box-show-more-comments">
-                            <button class="btn text-primary" data-toggle="modal" data-target="#all-comments-modal">
+                            <button class="btn text-primary" data-bs-toggle="modal" data-bs-target="#all-comments-modal">
                                 <span class="more">{{#str}} showallcomments, block_vitrina {{/str}} ({{commentscount}})</span>
                             </button>
                         </div>
@@ -297,8 +297,8 @@
                                     <h5 class="modal-label">{{#str}} commentsmodaltitle, block_vitrina {{/str}}</h5>
                                     <button
                                     type="button"
-                                    class="close"
-                                    data-dismiss="modal"
+                                    class="btn-close"
+                                    data-bs-dismiss="modal"
                                     aria-label="{{#str}} closebuttontitle, core {{/str}}">
                                     <span aria-hidden="true">&times;</span>
                                     </button>
